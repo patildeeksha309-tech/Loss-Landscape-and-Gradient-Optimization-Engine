@@ -1,0 +1,22 @@
+[
+  {
+    "learning_rate": 0.01,
+    "final_training_mse": 0.17373102772080487,
+    "first_step_below_0.01": null
+  },
+  {
+    "learning_rate": 0.08,
+    "final_training_mse": 0.0015676773965214094,
+    "first_step_below_0.01": 99
+  },
+  {
+    "learning_rate": 0.5,
+    "final_training_mse": 0.00102969585915735,
+    "first_step_below_0.01": 15
+  },
+  {
+    "learning_rate": 1.5,
+    "final_training_mse": 0.001029695481106887,
+    "first_step_below_0.01": 5
+  }
+]
